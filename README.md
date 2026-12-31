@@ -63,7 +63,7 @@ Oder die APK direkt unter [Releases](https://github.com/majid1992/opal/releases/
 | Filme, Serien, Untertitel | | ✓ |
 | Mehrere Playlists, Aufnahmen, Archiv, Mehrfachansicht | | ✓ |
 
-**Beta:** Wer Opal bis zum 31. Dezember 2026 zum ersten Mal startet, bekommt 12 Monate Premium kostenlos (ohne VPN und Online-Untertitel), ohne Konto und ohne Karte. Danach bleibt Live-TV gratis. Premium gibt es als Jahresabo, jederzeit zum Laufzeitende kündbar: [aktuelle Preise](https://asadim.de/opal/preise/).
+**Preise:** Live-TV ist dauerhaft kostenlos, ohne Konto und ohne Karte. Premium gibt es als Jahresabo, jederzeit zum Laufzeitende kündbar: [aktuelle Preise](https://asadim.de/opal/preise/).
 
 > Opal ist ein reiner Player und liefert keine Sender, Filme oder Serien. Nutze nur Playlists, zu denen du berechtigt bist.
 
@@ -99,7 +99,7 @@ Or download the APK from [Releases](https://github.com/majid1992/opal/releases/l
 
 ### Pricing
 
-**Beta:** everyone who starts Opal for the first time by 31 December 2026 gets 12 months of Premium for free (VPN and online subtitles not included), no account and no card needed. Live TV stays free afterwards. Premium is a yearly subscription you can cancel any time: [current prices](https://asadim.de/en/opal/pricing/).
+**Pricing:** live TV is free forever, no account and no card needed. Premium is a yearly subscription you can cancel any time: [current prices](https://asadim.de/en/opal/pricing/).
 
 > Opal is a player only and does not provide any channels, movies or series. Use only playlists you are entitled to.
 
